@@ -1,0 +1,159 @@
+body {
+    background-color: #30251F;
+    color: #49372B;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 18px;
+    padding-bottom: 40px;
+}
+
+h1 {
+    color:  #E9D9B5;
+    background-color: #49302F;
+    text-align: center;
+    font-weight: normal;
+    font-size: 34px;
+    letter-spacing: 2px;
+    padding: 30px 15px;
+    border-bottom: 5px solid #A77C48;
+    border-radius: 12px 5px 18px 7px;
+    margin: 0 0 20px;
+    text-shadow: 2px 2px 4px #211714;
+}
+
+h2, h3, h4 {
+    color: #49302F;
+    font-weight: normal;
+    border-bottom: 2px solid #A77C48;
+    padding-bottom: 6px;
+    letter-spacing: 1px;
+}
+
+nav {
+    background-color: #D4BE91;
+    border: 2px solid #8B6745;
+    border-radius: 8px 18px 6px 14px;
+    margin: 20px 0 25px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 3px 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+nav a {
+    color: #49302F;
+    display: inline-block;
+    font-weight: bold;
+    margin: 3px 7px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #963F48;
+    text-decoration: underline;
+}
+
+a {
+    color: #87464B;
+    overflow-wrap: anywhere;
+}
+
+a:hover {
+    color: #B08A52;
+}
+
+section {
+    background-color: #E8D8AF;
+    background-image:
+        radial-gradient(ellipse at 15% 20%,
+        rgba(133, 91, 48, 0.13), transparent 35%),
+        radial-gradient(ellipse at 85% 75%,
+        rgba(112, 67, 38, 0.12), transparent 40%);
+    border: 2px solid #A77C48;
+    border-radius: 12px 5px 18px 7px;
+    margin: 25px 0;
+    padding: 25px;
+    box-shadow:
+        4px 5px 0px #795A40,
+        7px 9px 15px rgba(0, 0, 0, 0.3);
+}
+
+ul {
+    padding-left: 28px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+img {
+    border: 3px solid #A77C48;
+    border-radius: 8px 4px 12px 5px;
+    height: auto;
+    max-width: 100%;
+}
+
+.gallery {
+    align-items: flex-start;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+.gallery img {
+    border-radius: 8px 4px 12px 5px;
+}
+
+.footer {
+    background-color: #E9D9B5;
+    color: #E8D8AF;
+    text-align: center;
+    padding: 25px;
+    margin-top: 35px;
+    border-top: 5px solid #A77C48;
+    border-radius: 8px 8px 0 0;
+    width: 100%;
+}
+
+.footer a {
+    color: #E9D9B5;
+}
+
+.footer a:hover {
+    color: #C47A83;
+    text-decoration: underline;
+}
+
+.home-button {
+    display: inline-block;
+    background-color: #D4BE91;
+    color: #49302F;
+    text-decoration: none;
+    padding: 8px 18px;
+    border: 1px solid #8B6745;
+    border-radius: 6px 14px 5px 12px;
+    font-size: 14px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.home-button:hover {
+    background-color: #963F48;
+    color: #F2E5C7;
+    transform: translateY(-2px);
+}
+
+.kumu-network {
+    display: block;
+    width: 100% !important;
+    max-width: 100%;
+    height: 600px;
+    box-sizing: border-box;
+    border: 2px solid #A77C48;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    margin: 15px 0;
+}

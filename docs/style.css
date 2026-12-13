@@ -37,7 +37,7 @@ h2, h3, h4 {
 
 
 nav {
-    background-color: #77A39A;
+    background-color: #8BD0DD;
     border: 3px solid #572F48;
     border-radius: 30px 10px 30px 10px;
     margin: 20px 0 25px;
@@ -69,7 +69,7 @@ a:hover {
 }
 
 section {
-    background-color: #fffdf7;
+    background-color: #FFF8BF;
     border: 3px solid #DC7668;
     border-radius: 35px 12px 35px 12px;
     margin: 25px 0;
@@ -125,4 +125,34 @@ img {
 .footer a:hover {
     color: #77A39A;
     text-decoration: underline;
+}
+
+.home-button {
+    display: inline-block;
+    background-color: #f5e8e8;
+    color: #9b5968;
+    text-decoration: none;
+    padding: 8px 18px;
+    border: 1px solid #d9aeb8;
+    border-radius: 25px;
+    font-size: 14px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.home-button:hover {
+    background-color: #d9aeb8;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.kumu-network {
+    width: 100%;
+    height: 600px;
+    box-sizing: border-box;
+    border: 2px solid #d9aeb8;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    display: block;
+    margin: 15px auto;
 }
